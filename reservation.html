@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Book your India travel reservation with Safari. Easy booking for Taj Mahal, Goa, Ladakh, Kerala tours. Quick reservation form, Best prices, Secure booking.">
+    <meta name="keywords" content="book travel India, reservation form, travel booking, tour reservation, India trip booking, Safari booking, hotel reservation India, flight booking India, cheapest tours, online booking India">
+    <meta name="author" content="Safari">
+    <meta name="robots" content="index, follow">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <title>Safari - Book Your Trip | Reservation</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-woox-travel.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+<!--
+
+TemplateMo 580 Woox Travel
+
+https://templatemo.com/tm-580-woox-travel
+
+-->
+  </head>
+
+<body>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <nav class="main-nav">
+                    <!-- ***** Logo Start ***** -->
+                    <a href="index.html" class="logo" style="font-size: 32px; font-weight: bold; color: white; text-decoration: none;">
+                        <i class="fa fa-compass" style="color: white; margin-right: 5px;"></i>Safari
+                    </a>
+                    <!-- ***** Logo End ***** -->
+                    <!-- ***** Menu Start ***** -->
+                    <ul class="nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="deals.html">Deals</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="reservation.html" class="active">Reservation</a></li>
+                    </ul>   
+                    <a class='menu-trigger'>
+                        <span>Menu</span>
+                    </a>
+                    <!-- ***** Menu End ***** -->
+                </nav>
+            </div>
+        </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <div class="second-page-heading">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <h4>Book Prefered Deal Here</h4>
+          <h2>Make Your Reservation</h2>
+          <p>Experience the adventure of a lifetime with Safari. Book your preferred deal and explore the best destinations across India.</p>
+          <div class="main-button"><a href="about.html">Discover More</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="more-info reservation-info">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-sm-6">
+          <div class="info-item">
+            <i class="fa fa-phone"></i>
+            <h4>Make a Phone Call</h4>
+            <a href="#">+91 98765 43210</a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-sm-6">
+          <div class="info-item">
+            <i class="fa fa-envelope"></i>
+            <h4>Contact Us via Email</h4>
+            <a href="#">info@safarinn.com</a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-sm-6">
+          <div class="info-item">
+            <i class="fa fa-map-marker"></i>
+            <h4>Visit Our Offices</h4>
+            <a href="#">Connaught Place, New Delhi, India</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reservation-form">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <form id="reservation-form" name="gs" method="submit" role="search" action="#">
+            <div class="row">
+              <div class="col-lg-12">
+                <h4>Make Your <em>Reservation</em> Through This <em>Form</em></h4>
+              </div>
+              <div class="col-lg-6">
+                  <fieldset>
+                      <label for="Name" class="form-label">Your Name</label>
+                      <input type="text" name="Name" class="Name" placeholder="Ex. Gaurav " autocomplete="on" required>
+                  </fieldset>
+              </div>
+              <div class="col-lg-6">
+                <fieldset>
+                    <label for="Number" class="form-label">Your Phone Number</label>
+                    <input type="text" name="Number" class="Number" placeholder="Ex. +91 xxxx xxx xxx" autocomplete="on" required>
+                </fieldset>
+              </div>
+              <div class="col-lg-6">
+                  <fieldset>
+                      <label for="chooseGuests" class="form-label">Number Of Guests</label>
+                      <select name="Guests" class="form-select" aria-label="Default select example" id="chooseGuests" onChange="this.form.click()">
+                          <option selected value="">ex. 3 or 4 or 5</option>
+                          <option type="checkbox" name="option1" value="1">1</option>
+                          <option value="2">2</option>
+                          <option value="3">3</option>
+                          <option value="4+">4+</option>
+                      </select>
+                  </fieldset>
+              </div>
+<div class="col-lg-6">
+                  <fieldset>
+                      <label for="checkin" class="form-label">Check In Date</label>
+                      <input type="date" name="checkin" class="date" onchange="updateCheckout()" required>
+                  </fieldset>
+              </div>
+              <div class="col-lg-6">
+                  <fieldset>
+                      <label for="checkout" class="form-label">Check Out Date</label>
+                      <input type="date" name="checkout" class="date" required>
+                  </fieldset>
+              </div>
+              <div class="col-lg-12">
+                  <fieldset>
+                      <label for="chooseDestination" class="form-label">Choose Your Package</label>
+                      <select name="Destination" class="form-select" aria-label="Default select example" id="chooseCategory" onChange="updatePrice(this.value)">
+                          <option selected value="">Select a Package</option>
+                          <option value="Taj Mahal, Agra|2 Days|₹5,000">Taj Mahal, Agra - 2 Days - ₹5,000</option>
+                          <option value="Golden Temple, Amritsar|1 Day|₹3,000">Golden Temple, Amritsar - 1 Day - ₹3,000</option>
+                          <option value="Pangong Tso, Ladakh|3 Days|₹12,000">Pangong Tso, Ladakh - 3 Days - ₹12,000</option>
+                          <option value="Goa Beach Vacation|4 Days|₹8,000">Goa Beach Vacation - 4 Days - ₹8,000</option>
+                          <option value="Jaipur, Rajasthan|3 Days|₹6,500">Jaipur, Rajasthan - 3 Days - ₹6,500</option>
+                          <option value="Kerala Backwaters|5 Days|₹10,000">Kerala Backwaters - 5 Days - ₹10,000</option>
+                          <option value="Delhi, New Delhi|2 Days|₹4,500">Delhi, New Delhi - 2 Days - ₹4,500</option>
+                          <option value="Mumbai, Maharashtra|2 Days|₹4,000">Mumbai, Maharashtra - 2 Days - ₹4,000</option>
+                          <option value="Varanasi, UP|3 Days|₹5,500">Varanasi, UP - 3 Days - ₹5,500</option>
+                          <option value="Shimla, Himachal|4 Days|₹7,500">Shimla, Himachal - 4 Days - ₹7,500</option>
+                      </select>
+                  </fieldset>
+              </div>
+              <div class="col-lg-6">
+                  <fieldset>
+                      <label for="price" class="form-label">Package Price (₹)</label>
+                      <input type="text" name="price" id="packagePrice" class="price" placeholder="Price will be shown" readonly>
+                  </fieldset>
+              </div>
+              <div class="col-lg-12">                        
+                  <fieldset>
+                      <button type="button" class="main-button" onclick="printReservation()">Make Your Reservation Now</button>
+                  </fieldset>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <p>Copyright © 2036 <a href="#">Safari</a> Company. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+
+  <script src="assets/js/isotope.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/wow.js"></script>
+  <script src="assets/js/tabs.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script src="assets/js/custom.js"></script>
+
+  <script>
+    $(".option").click(function(){
+      $(".option").removeClass("active");
+      $(this).addClass("active"); 
+    });
+
+    function updatePrice(value) {
+      if (value) {
+        var parts = value.split('|');
+        document.getElementById('packagePrice').value = parts[2];
+        
+        var checkin = document.querySelector('input[name="checkin"]').value;
+        if (checkin) {
+          var duration = parseInt(parts[1]);
+          var checkinDate = new Date(checkin);
+          checkinDate.setDate(checkinDate.getDate() + duration);
+          var checkout = checkinDate.toISOString().split('T')[0];
+          document.querySelector('input[name="checkout"]').value = checkout;
+        }
+      } else {
+        document.getElementById('packagePrice').value = '';
+      }
+    }
+
+    function updateCheckout() {
+      var checkin = document.querySelector('input[name="checkin"]').value;
+      var packageSelect = document.getElementById('chooseCategory');
+      if (checkin && packageSelect.value) {
+        var parts = packageSelect.value.split('|');
+        var duration = parseInt(parts[1]);
+        var checkinDate = new Date(checkin);
+        checkinDate.setDate(checkinDate.getDate() + duration);
+        var checkout = checkinDate.toISOString().split('T')[0];
+        document.querySelector('input[name="checkout"]').value = checkout;
+      }
+    }
+
+    function printReservation() {
+      var name = document.querySelector('input[name="Name"]').value;
+      var phone = document.querySelector('input[name="Number"]').value;
+      var guests = document.getElementById('chooseGuests').value;
+      var checkin = document.querySelector('input[name="checkin"]').value;
+      var checkout = document.querySelector('input[name="checkout"]').value;
+      var destinationSelect = document.getElementById('chooseCategory');
+      var destination = destinationSelect.value;
+      var price = document.getElementById('packagePrice').value;
+
+      if (!name || !phone || !guests || !checkin || !checkout || !destination || !price) {
+        alert('Please fill in all fields');
+        return;
+      }
+
+      var pkgInfo = destination.split('|');
+      var pkgName = pkgInfo[0];
+      var pkgDays = pkgInfo[1];
+
+      var printContent = '<!DOCTYPE html><html><head><title>Reservation Details - Safari</title><style>body { font-family: Arial, sans-serif; padding: 40px; max-width: 600px; margin: 0 auto; }h1 { color: #22b3c1; border-bottom: 2px solid #22b3c1; padding-bottom: 10px; }.detail { margin: 15px 0; padding: 10px; background: #f9f9f9; border-radius: 5px; }.label { font-weight: bold; color: #666; }.value { color: #333; font-size: 18px; margin-top: 5px; }.thankyou { margin-top: 30px; color: #22b3c1; font-size: 20px; }.logo { font-size: 24px; font-weight: bold; color: #22b3c1; }@media print { button { display: none; } }</style></head><body>';
+      printContent += '<div class="logo">Safari</div>';
+      printContent += '<h1>Reservation Confirmed!</h1>';
+      printContent += '<div class="detail"><div class="label">Name:</div><div class="value">' + name + '</div></div>';
+      printContent += '<div class="detail"><div class="label">Phone Number:</div><div class="value">' + phone + '</div></div>';
+      printContent += '<div class="detail"><div class="label">Number of Guests:</div><div class="value">' + guests + '</div></div>';
+      printContent += '<div class="detail"><div class="label">Check In Date:</div><div class="value">' + checkin + '</div></div>';
+      printContent += '<div class="detail"><div class="label">Check Out Date:</div><div class="value">' + checkout + '</div></div>';
+      printContent += '<div class="detail"><div class="label">Package:</div><div class="value">' + pkgName + ' (' + pkgDays + ')</div></div>';
+      printContent += '<div class="detail"><div class="label">Total Price:</div><div class="value">' + price + '</div></div>';
+      printContent += '<p class="thankyou">Thank you for your reservation!</p>';
+      printContent += '<button onclick="window.print()" style="padding: 10px 20px; background: #22b3c1; color: white; border: none; cursor: pointer; margin-top: 20px;">Print</button>';
+      printContent += '</body></html>';
+
+      var printWindow = window.open('', '_blank');
+      printWindow.document.write(printContent);
+      printWindow.onload = function() { printWindow.print(); };
+      printWindow.document.close();
+    }
+  </script>
+
+  </body>
+
+</html>
